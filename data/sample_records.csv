@@ -1,0 +1,7 @@
+full_name,email,phone,address
+John Smith,john.smith@example.com,+1-202-555-0101,120 Market Street Springfield
+Jane Doe,jane.doe@example.com,+1-202-555-0102,44 Lake Road Springfield
+John Smith,john.smith@example.com,+1-202-555-0101,120 Market Street Springfield
+Jon Smith,jon.smith@example.com,+1-202-555-0101,120 Market St Springfield
+Mary Johnson,mary.johnson@example.com,+1-202-555-0103,88 Pine Avenue Shelbyville
+Invalid User,not-an-email,555,No
